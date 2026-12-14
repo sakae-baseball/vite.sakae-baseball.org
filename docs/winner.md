@@ -51,5 +51,5 @@
 | 69 | 2023年 | [組み合わせ表](tournament/69.md)/[表彰チーム・選手](winner/69.md) |
 | 70 | 2024年 | [組み合わせ表](tournament/70.md)/[表彰チーム・選手](winner/70.md) |
 | 71 |2025年  |[組み合わせ表](tournament/71.md)/[表彰チーム・選手](winner/71.md) |
-| 72 |2026年  |[組み合わせ表](news/2026-02-28-tournament.md)|
+| 72 |2026年  |[組み合わせ表](news/2026-02-28-tournament.md)/[表彰チーム・選手](winner/72.md)|
 
